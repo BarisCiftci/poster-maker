@@ -1,0 +1,5 @@
+{
+  "name": "Copy of PosterMaker",
+  "description": "An AI-powered app to generate professional-looking movie posters from a title, logline, genre, and a reference image.",
+  "requestFramePermissions": []
+}
